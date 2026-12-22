@@ -1,0 +1,14 @@
+# Sorteio Divertido — protótipo
+
+Abra `index.html` em um navegador moderno (Chrome, Edge, Safari ou Firefox). Não precisa instalar nada nem ter internet.
+
+## Recursos
+- Sorteio por intervalo numérico personalizável.
+- Sorteio por lista de nomes/números (um por linha, ou separados por vírgula/;).
+- Roleta animada com duração de 10, 12 ou 15 segundos.
+- Aleatoriedade criptográfica do navegador (`crypto.getRandomValues`) com rejeição para evitar viés de módulo.
+- Efeitos sonoros, botão para silenciar e música ambiente opcional.
+- Histórico local durante a sessão, layout responsivo para computador e celular.
+
+## Observações
+É um protótipo web local. Os resultados não são salvos depois de fechar/recarregar a página. Para publicar como PWA/APK/iOS, será necessário configurar hospedagem HTTPS, ícones, manifesto e service worker, e depois empacotar/publicar conforme a plataforma.
